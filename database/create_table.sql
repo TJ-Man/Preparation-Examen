@@ -1,4 +1,4 @@
-drop database livraison if exists;
+drop database if exists livraison;
 create database livraison;
 use livraison;
 
@@ -52,4 +52,10 @@ create table trajets (
       references depots ( id ),
    constraint fk_trajet_zone_livraison foreign key ( id_zone_livraison )
       references zones_livraison ( id )
+);
+
+create table panne(
+   id int primary key auto_increment,
+   date_debut datetime,
+   date_fin datetime
 );
