@@ -12,7 +12,7 @@ class MotoModel
 
     public function getMoto()
     {
-        $stmt = $this->db->query('SELECT * FROM moto LIMIT 1');
+        $stmt = $this->db->query('SELECT * FROM motos LIMIT 1');
         return $stmt->fetch();
     }
 }

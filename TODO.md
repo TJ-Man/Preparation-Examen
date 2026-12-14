@@ -48,7 +48,7 @@
 | [x] | Dépôt Git créé et partagé avec l'enseignant                                | T.J         | fait    |          |
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | T.J         | fait    |          |
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Tsiaro      | fait    |          |
-| [ ] | Connexion à la base configurée et testée                                   |             | À faire |          |
+| [x] | Connexion à la base configurée et testée                                   | T.J         | fait    |          |
 | [ ] | Répartition des tâches entre les deux membres du binôme                    |             | À faire |          |
 | [x] | Lecture complète du sujet et liste des questions au besoin                 | T.J, Tsiaro | fait    |          |
 

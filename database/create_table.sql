@@ -1,3 +1,6 @@
+create database livraison if not exists;
+use livraison;
+
 drop table if exists trajets;
 drop table if exists tournees;
 drop table if exists motos;
