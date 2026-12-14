@@ -52,7 +52,7 @@ create table tournees (
    constraint fk_tournee_moto foreign key ( id_moto )
       references motos ( id ),
    constraint fk_tournee_livreur foreign key ( id_livreur )
-      references livreurs ( id )
+      references livreurs ( id ),
    constraint fk_tournee_trajet foreign key ( id_trajet )
       references trajets ( id )
 );
