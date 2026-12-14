@@ -1,4 +1,5 @@
-create database livraison if not exists;
+drop database livraison if exists;
+create database livraison;
 use livraison;
 
 drop table if exists trajets;
