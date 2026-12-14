@@ -60,8 +60,8 @@
 | [ ] | Modèle conceptuel de données (MCD) dessiné                                                         |        | À faire |          |
 | [ ] | Modèle logique de données (MLD) rédigé                                                             |        | À faire |          |
 | [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | Tsiaro | fait    |          |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             |        | À faire |          |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    |        | À faire |          |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | Tsiaro | fait    |          |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | Tsiaro | fait    |          |
 | [ ] | Table des pannes de moto (date de début, date de fin)                                              |        | À faire |          |
 | [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          |        | À faire |          |
 
