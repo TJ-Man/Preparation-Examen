@@ -23,14 +23,14 @@
 | Étudiant 2 :                      | Tsiaro-rak                                       |
 | SGBD choisi (MySQL ou PostgreSQL) | MySQL                                            |
 | Lien du dépôt Git                 | https://github.com/TJ-Man/Preparation-Examen.git |
-| Date de dernière mise à jour      |                                                  |
+| Date de dernière mise à jour      | 14/12/2026                                       |
 
 ## Avancement global
 
 | Partie                                 | Progression (cases cochées / total) |
 | -------------------------------------- | ----------------------------------- |
 | 0. Préparation                         | 6 / 6                               |
-| 1. Conception de la base               | / 8                                 |
+| 1. Conception de la base               | 6 / 8                               |
 | 2. Jeu de données de test              | 6/ 6                                |
 | 3. Saisie des tournées                 | / 5                                 |
 | 4. Requêtes : bénéfices et rentabilité | / 6                                 |
@@ -69,14 +69,14 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 ## 2. Jeu de données de test
 
-| ✔   | Tâche                                                                         | Qui | Statut  | Remarque |
-| --- | ----------------------------------------------------------------------------- | --- | ------- | -------- |
-| [x] | Script `insert_data.sql` créé                                                 | T.J | fait    |          |
-| [x] | Au moins 4 motos et 4 livreurs                                                | T.J | fait    |          |
-| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances         | T.J | fait    |          |
-| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour      | T.J | fait    |          |
-| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | T.J | fait    |          |
-| [x] | Pannes insérées, dont une qui chevauche deux mois                             | T.J | fait    |          |
+| ✔   | Tâche                                                                         | Qui | Statut | Remarque |
+| --- | ----------------------------------------------------------------------------- | --- | ------ | -------- |
+| [x] | Script `insert_data.sql` créé                                                 | T.J | fait   |          |
+| [x] | Au moins 4 motos et 4 livreurs                                                | T.J | fait   |          |
+| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances         | T.J | fait   |          |
+| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour      | T.J | fait   |          |
+| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | T.J | fait   |          |
+| [x] | Pannes insérées, dont une qui chevauche deux mois                             | T.J | fait   |          |
 
 ## 3. Saisie des tournées
 
