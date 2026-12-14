@@ -40,22 +40,22 @@
          references zones_livraison ( id )
    );
 
-   create table tournees (
-      id         int primary key auto_increment,
-      id_moto    int,
-      id_livreur int,
-      id_trajet int,
-      debut      datetime,
-      fin        datetime,
-      recette    int,
-      carburant  int,
-      constraint fk_tournee_moto foreign key ( id_moto )
-         references motos ( id ),
-      constraint fk_tournee_livreur foreign key ( id_livreur )
-         references livreurs ( id ),
-      constraint fk_tournee_trajet foreign key ( id_trajet )
-         references trajets ( id )
-   );
+create table tournees (
+   id         int primary key auto_increment,
+   id_moto    int,
+   id_livreur int,
+   id_trajet int,
+   debut      datetime,
+   fin        datetime,
+   recette    int,
+   carburant  int,
+   constraint fk_tournee_moto foreign key ( id_moto )
+      references motos ( id ),
+   constraint fk_tournee_livreur foreign key ( id_livreur )
+      references livreurs ( id ),
+   constraint fk_tournee_trajet foreign key ( id_trajet )
+      references trajets ( id )
+);
 
    create table panne(
       id int primary key auto_increment,
