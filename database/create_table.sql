@@ -57,7 +57,6 @@ create table tournees (
       references trajets ( id )
 );
 
-
 create table panne(
    id int primary key auto_increment,
    date_debut datetime,

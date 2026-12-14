@@ -29,7 +29,7 @@
 
 | Partie                                 | Progression (cases cochées / total) |
 | -------------------------------------- | ----------------------------------- |
-| 0. Préparation                         | / 6                                 |
+| 0. Préparation                         | 6 / 6                               |
 | 1. Conception de la base               | / 8                                 |
 | 2. Jeu de données de test              | / 6                                 |
 | 3. Saisie des tournées                 | / 5                                 |
@@ -43,14 +43,14 @@
 
 ## 0. Préparation
 
-| ✔   | Tâche                                                                      | Qui         | Statut  | Remarque |
-| --- | -------------------------------------------------------------------------- | ----------- | ------- | -------- |
-| [x] | Dépôt Git créé et partagé avec l'enseignant                                | T.J         | fait    |          |
-| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | T.J         | fait    |          |
-| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Tsiaro      | fait    |          |
-| [x] | Connexion à la base configurée et testée                                   | T.J         | fait    |          |
-| [ ] | Répartition des tâches entre les deux membres du binôme                    |             | À faire |          |
-| [x] | Lecture complète du sujet et liste des questions au besoin                 | T.J, Tsiaro | fait    |          |
+| ✔   | Tâche                                                                      | Qui         | Statut | Remarque |
+| --- | -------------------------------------------------------------------------- | ----------- | ------ | -------- |
+| [x] | Dépôt Git créé et partagé avec l'enseignant                                | T.J         | fait   |          |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | T.J         | fait   |          |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Tsiaro      | fait   |          |
+| [x] | Connexion à la base configurée et testée                                   | T.J         | fait   |          |
+| [x] | Répartition des tâches entre les deux membres du binôme                    | T.J, Tsiaro | fait   |          |
+| [x] | Lecture complète du sujet et liste des questions au besoin                 | T.J, Tsiaro | fait   |          |
 
 ## 1. Conception de la base de données
 
