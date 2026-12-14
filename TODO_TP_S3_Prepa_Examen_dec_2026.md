@@ -15,14 +15,14 @@
 
 | Champ | Valeur |
 |---|---|
-| Étudiant 1 : nom, prénom | |
-| Étudiant 1 : numéro étudiant | |
-| Étudiant 1 : user Git | |
-| Étudiant 2 : nom, prénom | |
-| Étudiant 2 : numéro étudiant | |
-| Étudiant 2 : user Git | |
+| Étudiant 1 : T.J MANAMASINIAINA | |
+| Étudiant 1 : ETU004975 | |
+| Étudiant 1 : TJ-Man | |
+| Étudiant 2 : RAKOTONDRAVELO Tsiaro Ny Aina | |
+| Étudiant 2 : ETU004836 | |
+| Étudiant 2 : Tsiaro-rak | |
 | SGBD choisi (MySQL ou PostgreSQL) | |
-| Lien du dépôt Git | |
+| Lien du dépôt Git |https://github.com/TJ-Man/Preparation-Examen.git |
 | Date de dernière mise à jour | |
 
 ## Avancement global
