@@ -1,8 +1,8 @@
 <?php
 // Crée la base SQLite et quelques données : php database/init.php
-$pdo = new PDO('sqlite:' . __DIR__ . '/app.sqlite');
+$pdo = new PDO('sqlite:' . __DIR__ . '/livraison.sqlite');
 $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
-$pdo->exec('DROP TABLE IF EXISTS etudiant');
+$pdo->exec('DROP TABLE IF EXISTS livraison');
 $pdo->exec('CREATE TABLE etudiant (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     nom TEXT NOT NULL,
