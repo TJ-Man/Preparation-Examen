@@ -1,3 +1,6 @@
+create database if not exists livraison;
+use livraison;
+
 drop table if exists trajet;
 drop table if exists tournee;
 drop table if exists moto;
@@ -6,33 +9,33 @@ drop table if exists depot;
 drop table if exists zone_livraison;
 
 create table depot (
-   id  integer primary key,
+   id  int primary key auto_increment,
    nom varchar(20)
 );
 
 create table zone_livraison (
-   id  integer primary key,
+   id  int primary key auto_increment,
    nom varchar(20)
 );
 
 create table moto (
-   id            integer primary key,
+   id            int primary key auto_increment,
    matriculation varchar(20)
 );
 
 create table livreur (
-   id  integer primary key,
+   id  int primary key auto_increment,
    nom varchar(20)
 );
 
 create table tournee (
-   id         integer primary key,
-   id_moto    integer,
-   id_livreur integer,
+   id         int primary key auto_increment,
+   id_moto    int,
+   id_livreur int,
    debut      datetime,
    fin        datetime,
-   recette    integer,
-   carburant  integer,
+   recette    int,
+   carburant  int,
    constraint fk_tournee_moto foreign key ( id_moto )
       references moto ( id ),
    constraint fk_tournee_livreur foreign key ( id_livreur )
@@ -40,9 +43,9 @@ create table tournee (
 );
 
 create table trajet (
-   id                integer primary key,
-   id_depot          integer,
-   id_zone_livraison integer,
+   id                int primary key auto_increment,
+   id_depot          int,
+   id_zone_livraison int,
    constraint fk_trajet_depot foreign key ( id_depot )
       references depot ( id ),
    constraint fk_trajet_zone_livraison foreign key ( id_zone_livraison )
