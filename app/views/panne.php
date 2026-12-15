@@ -9,10 +9,10 @@
     <h1>Saisie de panne pour une moto</h1>
     <form action="/inserer_panne" method="post">
         <label >Date debut :</label>
-        <input type="datetime-local" name="debut" >
+        <input type="datetime-local" name="debut" required>
         <br>
         <label>Date fin : </label>
-        <input type="datetime-local" name="fin" >
+        <input type="datetime-local" name="fin" required>
         <br>
         <label>Les motos disponibles :</label>
         <select name="moto">
