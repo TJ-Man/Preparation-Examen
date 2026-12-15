@@ -15,4 +15,8 @@ class MotoModel
         $stmt = $this->db->query('SELECT * FROM motos LIMIT 1');
         return $stmt->fetch();
     }
+    public function findAll(): array
+    {
+        return $this->db->query('SELECT * FROM motos ORDER BY id')->fetchAll();
+    }
 }
