@@ -49,7 +49,7 @@ insert into tournees (id_moto, id_livreur, id_trajet, debut, fin, recette, carbu
    (1, 3, 5, '2026-12-09 14:00:00', '2026-12-09 16:30:00', 41000, 2600);
 
 -- Pannes (dont une qui chevauche novembre et décembre)
-insert into panne (date_debut, date_fin) values
-   ('2026-11-12 10:00:00', '2026-11-12 15:00:00'),
-   ('2026-11-29 16:00:00', '2026-12-02 10:00:00'),
-   ('2026-12-07 09:00:00', '2026-12-07 13:00:00');
+insert into pannes (date_debut, date_fin,id_moto) values
+   ('2026-11-12 10:00:00', '2026-11-12 15:00:00',2),
+   ('2026-11-29 16:00:00', '2026-12-02 10:00:00',3),
+   ('2026-12-07 09:00:00', '2026-12-07 13:00:00',4);
