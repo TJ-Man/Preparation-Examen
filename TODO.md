@@ -23,7 +23,7 @@
 | Étudiant 2 :                      | Tsiaro-rak                                       |
 | SGBD choisi (MySQL ou PostgreSQL) | MySQL                                            |
 | Lien du dépôt Git                 | https://github.com/TJ-Man/Preparation-Examen.git |
-| Date de dernière mise à jour      | 14/12/2026                                       |
+| Date de dernière mise à jour      | 15/12/2026                                       |
 
 ## Avancement global
 
@@ -90,15 +90,15 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 ## 4. Requêtes : bénéfices et rentabilité
 
-| ✔   | Tâche                                                                      | Qui | Statut  | Remarque |
-| --- | -------------------------------------------------------------------------- | --- | ------- | -------- |
-| [x] | 1. Liste par jour des motos et du livreur correspondant                    | T.J | fait    |          |
-| [ ] | 1.a Colonne « kilomètres effectués »                                       |     | À faire |          |
-| [ ] | 1.b Colonne « montant recette »                                            |     | À faire |          |
-| [ ] | 1.c Colonne « montant carburant »                                          |     | À faire |          |
-| [ ] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant |     | À faire |          |
-| [ ] | 3. Total du montant bénéfice par jour                                      |     | À faire |          |
-| [ ] | 4. Tournées les plus rentables par jour                                    |     | À faire |          |
+| ✔   | Tâche                                                                      | Qui | Statut | Remarque |
+| --- | -------------------------------------------------------------------------- | --- | ------ | -------- |
+| [x] | 1. Liste par jour des motos et du livreur correspondant                    | T.J | fait   |          |
+| [x] | 1.a Colonne « kilomètres effectués »                                       | T.J | fait   |          |
+| [x] | 1.b Colonne « montant recette »                                            | T.J | fait   |          |
+| [x] | 1.c Colonne « montant carburant »                                          | T.J | fait   |          |
+| [x] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | T.J | fait   |          |
+| [x] | 3. Total du montant bénéfice par jour                                      | T.J | fait   |          |
+| [ ] | 4. Tournées les plus rentables par jour                                    |     |        |          |
 
 Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dans le sujet.
 
