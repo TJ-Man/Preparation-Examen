@@ -57,11 +57,11 @@ create table tournees (
       references trajets ( id )
 );
 
-   create table pannes(
+   create table pannes ( 
       id int primary key auto_increment,
       date_debut datetime,
       date_fin datetime ,
       id_moto int ,
       constraint fk_panne_moto foreign key ( id_moto )
-      references motos ( id ),
+      references motos ( id )
    );
